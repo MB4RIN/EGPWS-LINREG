@@ -60,14 +60,13 @@ alerting. This supports the stance of our project that the ML model should be us
 as an advisory component (continuous estimation of clearance), while the certified
 rule-based TAWS keeps the final warning.
 
-![Predicted vs actual](taws/results/pred_vs_actual.png)
-![Error per airport](taws/results/mae_per_airport.png)
-![Coefficients](taws/results/coefficients.png)
+![Predicted vs actual](results/pred_vs_actual.png)
+![Error per airport](results/mae_per_airport.png)
+![Coefficients](results/coefficients.png)
 
 ## Run
 
 ```bash
-cd taws
 pip install -r requirements.txt
 python src/prepare_data.py      # downloads ~200 MB of DEM tiles, builds the CSV
 python src/linear_regression.py # trains, evaluates, writes results/
