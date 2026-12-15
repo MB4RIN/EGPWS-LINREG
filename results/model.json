@@ -1,0 +1,23 @@
+{
+  "intercept": 150.55805502126077,
+  "coefficients": {
+    "agl_ft": 0.8497627847174734,
+    "vertical_rate": 0.5360472007928178,
+    "groundspeed": 0.6564190303258622,
+    "terrain_ft": 0.4278708190880442,
+    "terrain_ahead_ft": -0.4034039762100382
+  },
+  "test_airports": [
+    "funchal",
+    "nice",
+    "kingston",
+    "vienna",
+    "london_gatwick",
+    "kiruna"
+  ],
+  "n_train": 28736,
+  "n_test": 9167,
+  "tuned_alert_limit_ft": 850,
+  "cv_mae_lr": 244.69635726985197,
+  "cv_mae_rule": 277.0734784854197
+}

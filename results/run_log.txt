@@ -1,0 +1,14 @@
+Train: 28736 points, 18 airports | Test: 9167 points, airports ['funchal', 'nice', 'kingston', 'vienna', 'london_gatwick', 'kiruna']
+
+                                        MAE_ft  RMSE_ft     R2  real_alerts  caught  missed  false_alerts  recall  precision
+Persistence                            322.467  494.578  0.513        594.0   101.0   493.0         440.0   0.170      0.187
+Rule-based look-ahead                  273.264  466.488  0.567        594.0   539.0    55.0         543.0   0.907      0.498
+Linear regression                      237.262  348.557  0.758        594.0   253.0   341.0         365.0   0.426      0.409
+Linear regression, alert limit 850 ft  237.262  348.557  0.758        594.0   517.0    77.0         558.0   0.870      0.481
+
+Equation (feet, ft/min, knots):
+  AGL_60s = 150.6 +0.8498*agl_ft +0.5360*vertical_rate +0.6564*groundspeed +0.4279*terrain_ft -0.4034*terrain_ahead_ft
+
+Airport-wise 6-fold CV, mean MAE (ft): LR 245 vs rule-based 277
+
+Figures and tables saved to /home/user/taws-linreg/results
