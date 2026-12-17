@@ -1,4 +1,4 @@
-# Linear regression for TAWS/EGPWS
+# Linear regression for EGPWS
 
 This code tests a hypothesis based on a very basic premise: whether a linear regression model
 trained on real flight data can predict an airplane's height above terrain 60 seconds into the future
